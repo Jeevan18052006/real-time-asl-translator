@@ -1,0 +1,7 @@
+Flask
+flask-cors
+mediapipe
+numpy
+opencv-python
+pyttsx3
+scikit-learn

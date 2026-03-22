@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.idea/
+.vscode/
+logs/
+Real-Time ASL (Sign Language) to Speech Translator/
+asl_alphabet_train/
+
+data/
+*.pickle
+*.p
+*.pkl
